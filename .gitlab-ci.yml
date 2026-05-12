@@ -1,0 +1,82 @@
+#################################################
+# GitLab CI/CD Variables
+#
+# Add these variables inside:
+# GitLab → Settings → CI/CD → Variables
+#################################################
+
+#################################################
+# PRIVATE SSH KEY
+#
+# Generate using:
+#
+# ssh-keygen -t rsa -b 4096 -C "gitlab-ci"
+#
+# Then copy:
+#
+# cat ~/.ssh/id_rsa
+#
+# And paste the FULL private key here
+#################################################
+
+SSH_PRIVATE_KEY="-----BEGIN OPENSSH PRIVATE KEY-----
+YOUR_PRIVATE_KEY_HERE
+-----END OPENSSH PRIVATE KEY-----"
+
+#################################################
+# VPS PUBLIC IP
+#
+# Example:
+# 192.168.1.1
+#################################################
+
+VPS_IP="YOUR_VPS_IP"
+
+#################################################
+# VPS USER
+#
+# Linux deploy user
+#
+# Example:
+# deploy
+#################################################
+
+VPS_USER="YOUR_DEPLOY_USER"
+
+#################################################
+# APPLICATION PATH
+#
+# Example:
+# /var/www/nextjs-app
+#################################################
+
+APP_PATH="/var/www/YOUR_APP_NAME"
+
+#################################################
+# APPLICATION NAME
+#
+# Used by PM2
+#
+# Example:
+# nextjs-app
+#################################################
+
+APP_NAME="YOUR_APP_NAME"
+
+#################################################
+# APPLICATION PORT
+#
+# Example:
+# 3000
+#################################################
+
+APP_PORT="3000"
+
+#################################################
+# DEPLOYMENT BRANCH
+#
+# Example:
+# main
+#################################################
+
+BRANCH="main"
